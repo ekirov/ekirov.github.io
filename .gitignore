@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env*
+
+# Design export: reference only, never published
+design-reference.html
+
+# Original photos (they carry location metadata)
+*.heic
+*.HEIC
+
+# Data rule: no provider exports or match footage in this public repo
+*.csv
+*.xls
+*.xlsx
+*.mp4
+*.mov
+
+# Local notes and test tools, never published
+handoff.md
+.local/

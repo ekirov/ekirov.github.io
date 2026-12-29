@@ -1,0 +1,19 @@
+---
+import { tabs } from '../nav';
+interface Props { variant: 'home' | 'side' }
+const { variant } = Astro.props;
+const path = Astro.url.pathname;
+const current = (href: string) => (path === href ? 'page' : path.startsWith(href) ? 'true' : undefined);
+---
+<ul class:list={['tabs', `${variant}-tabs`]} role="list">
+  {tabs.map((tab) => (
+    <li>
+      <a href={tab.href} aria-current={current(tab.href)}>
+        <span class="circle">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" set:html={tab.icon} />
+        </span>
+        <span class="name">{tab.label}</span>
+      </a>
+    </li>
+  ))}
+</ul>

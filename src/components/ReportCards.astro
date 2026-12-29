@@ -1,0 +1,37 @@
+---
+// Turns a report's Markdown into sections. Each "## Heading" starts one.
+// An italic line straight after the heading is the small label above it.
+// A ">" line (placeholder or image) is the visual beside the text.
+const html = await Astro.slots.render('default');
+const blocks = html.trim().split(/(?=<h2[\s>])/);
+const intro = blocks[0]?.startsWith('<h2') ? '' : (blocks.shift() ?? '');
+
+const cards = blocks.map((part) => {
+  const heading = part.match(/^<h2[\s\S]*?<\/h2>/)?.[0] ?? '';
+  let text = part.slice(heading.length);
+  const tag = text.match(/^\s*<p><em>([\s\S]*?)<\/em><\/p>/);
+  if (tag) text = text.slice(tag[0].length);
+  const visuals: string[] = [];
+  text = text.replace(/<blockquote>([\s\S]*?)<\/blockquote>/g, (_, inner: string) => {
+    visuals.push(inner);
+    return '';
+  });
+  return { heading, tag: tag?.[1], text, visuals };
+});
+---
+{intro && <div class="prose" set:html={intro} />}
+{cards.map((card) => (
+  <section class="report-card">
+    <div class="report-text">
+      {card.tag && <span class="tag" set:html={card.tag} />}
+      <Fragment set:html={card.heading + card.text} />
+    </div>
+    {card.visuals.length > 0 && (
+      <div class="visuals">
+        {card.visuals.map((visual) => (
+          <div class:list={['visual', { filled: visual.includes('<img') }]} set:html={visual} />
+        ))}
+      </div>
+    )}
+  </section>
+))}

@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import { longDate } from '../../dates';
+import Inner from '../../layouts/Inner.astro';
+const posts = (await getCollection('posts')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Inner title="Blog" description="Blog posts by Emil Kirov.">
+  <h1>Blog</h1>
+  {posts.length === 0 ? (
+    <p class="empty">No posts yet.</p>
+  ) : (
+    <ul class="tiles" role="list">
+      {posts.map(({ id, data }) => (
+        <li>
+          <a class="tile" href={`/blog/${id}/`}>
+            <div class="tile-text">
+              <time class="tag" datetime={data.date.toISOString().slice(0, 10)}>{longDate(data.date)}</time>
+              <h2>{data.title}</h2>
+              <p>{data.summary}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+</Inner>

@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import ReportCards from '../../components/ReportCards.astro';
+import Inner from '../../layouts/Inner.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('reports')).map((report) => ({ params: { id: report.id }, props: { report } }));
+}
+const { report } = Astro.props;
+const { title, kind, lead, summary } = report.data;
+const { Content } = await render(report);
+---
+<Inner title={`${title}: ${kind}`} description={summary} type="article">
+  <article class="report">
+    <a class="back" href="/soccer/">&larr; All soccer analysis</a>
+    <header>
+      <span class="tag">{kind}</span>
+      <h1>{title}</h1>
+      <p class="lead">{lead}</p>
+    </header>
+    <ReportCards><Content /></ReportCards>
+  </article>
+</Inner>

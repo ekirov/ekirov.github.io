@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import Inner from '../../layouts/Inner.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects', ({ data }) => !data.link && !data.inProgress);
+  return projects.map((project) => ({ params: { id: project.id }, props: { project } }));
+}
+const { project } = Astro.props;
+const { title, label, summary } = project.data;
+const { Content } = await render(project);
+---
+<Inner title={title} description={summary} type="article">
+  <article class="report">
+    <a class="back" href="/coding/">&larr; All coding projects</a>
+    <header>
+      <span class="tag">{label}</span>
+      <h1>{title}</h1>
+      <p class="lead">{summary}</p>
+    </header>
+    <div class="prose"><Content /></div>
+  </article>
+</Inner>

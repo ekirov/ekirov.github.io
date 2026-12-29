@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import photo from '../assets/about.jpg';
+import Inner from '../layouts/Inner.astro';
+---
+<Inner title="About me" description="I play the game, coach it and build tools to analyze it.">
+  <h1>About me</h1>
+  <div class="about">
+    <section class="about-intro">
+      <Image src={photo} alt="Emil Kirov smiling and holding a tall gold trophy" width={168} height={168} densities={[1, 2, 3]} loading="eager" />
+      <div>
+        <h2>I play the game, coach it and build tools to analyze it.</h2>
+        <p>[Short intro]</p>
+      </div>
+    </section>
+    <div class="facts">
+      <section class="tile"><h2>Player</h2><p>Played in college and now plays semi&#8209;pro.</p></section>
+      <section class="tile"><h2>Coach</h2><p>US Soccer D License. Two years at a community college and two in youth soccer.</p></section>
+      <section class="tile"><h2>Engineer</h2><p>Software engineer with a Computer Science degree from UC San Diego.</p></section>
+    </div>
+    <section class="contact">
+      <h2>Get in touch</h2>
+      <p><span>[email]</span> <span>[LinkedIn]</span> <span>[GitHub]</span></p>
+    </section>
+  </div>
+</Inner>
