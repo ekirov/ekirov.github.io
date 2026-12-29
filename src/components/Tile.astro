@@ -1,19 +1,33 @@
 ---
-interface Props { id: string; label: string; title: string; summary: string; href?: string; art?: string }
-const { id, label, title, summary, href, art } = Astro.props;
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Day from './Day.astro';
+
+interface Props { id: string; label: string; title: string; summary: string; href?: string; art?: string; season?: string; uploaded?: Date }
+const { id, label, title, summary, href, art, season, uploaded } = Astro.props;
 
 const drawings = import.meta.glob<string>('../art/*.svg', { query: '?raw', import: 'default', eager: true });
 const drawing = (name: string) => drawings[`../art/${name}.svg`];
 if (art && !drawing(art)) throw new Error(`"${id}" asks for src/art/${art}.svg, which does not exist.`);
 const svg = drawing(art ?? id) ?? drawing('default');
+// A picture named after the entry, src/assets/tiles/<id>.png, replaces the drawing.
+const pictures = import.meta.glob<ImageMetadata>('../assets/tiles/*.png', { import: 'default', eager: true });
+const picture = pictures[`../assets/tiles/${id}.png`];
 const Tag = href ? 'a' : 'div';
 ---
 <li>
   <Tag class="tile" href={href}>
-    <Fragment set:html={svg.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" ')} />
+    {picture ? (
+      <Image class="tile-picture" src={picture} alt="" width={504} loading="eager" />
+    ) : (
+      <Fragment set:html={svg.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" ')} />
+    )}
     <div class="tile-text">
-      <span class="tag">{label}</span>
-      <h2>{title}</h2>
+      <div class="tile-top">
+        <span class="tag">{label}</span>
+        {uploaded && <span class="uploaded">Uploaded <Day date={uploaded} /></span>}
+      </div>
+      <h2>{title}{season && <span class="season"> {season}</span>}</h2>
       <p>{summary}</p>
     </div>
   </Tag>

@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import { longDate } from '../../dates';
+import Day from '../../components/Day.astro';
 import Inner from '../../layouts/Inner.astro';
 
 export async function getStaticPaths() {
@@ -14,7 +14,7 @@ const { Content } = await render(post);
   <article class="report">
     <a class="back" href="/blog/">&larr; All posts</a>
     <header>
-      <time class="tag" datetime={date.toISOString().slice(0, 10)}>{longDate(date)}</time>
+      <Day class="tag" date={date} />
       <h1>{title}</h1>
       <p class="lead">{summary}</p>
     </header>

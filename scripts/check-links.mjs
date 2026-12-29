@@ -20,7 +20,7 @@ if (pages.length === 0) problems.push('dist has no pages. Run "npm run build" fi
 for (const page of pages) {
   const html = read(join('dist', page));
   const base = new URL(page.replaceAll('\\', '/').replace(/index\.html$/, ''), `${SITE}/`);
-  const urls = [...html.matchAll(/\s(?:href|src|content)="([^"]+)"/g)]
+  const urls = [...html.matchAll(/\s(?:href|src|poster|content)="([^"]+)"/g)]
     .filter(([attr, value]) => !attr.trim().startsWith('content') || value.startsWith(SITE))
     .map((match) => match[1]);
   for (const [, set] of html.matchAll(/\ssrcset="([^"]+)"/g)) urls.push(...set.split(',').map((s) => s.trim().split(' ')[0]));

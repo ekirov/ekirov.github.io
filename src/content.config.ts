@@ -16,6 +16,10 @@ const reports = defineCollection({
     tileKind: z.string().optional(), // only if the tile label differs from the page label
     summary: z.string(),
     lead: z.string(),
+    note: z.string().optional(), // editor's note, in the right margin on wide screens
+    season: z.string().optional(), // shown after the title, on the tile and the page
+    uploaded: z.coerce.date(), // shown on the tile
+    video: z.string().regex(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/).optional(), // recorded presentation, played under the lead
     order: z.number().default(100), // lowest first
     art,
   }),

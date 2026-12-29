@@ -11,12 +11,14 @@ design-reference.html
 *.heic
 *.HEIC
 
-# Data rule: no provider exports or match footage in this public repo
+# Data rule: no raw data exports; video only as finished clips
 *.csv
 *.xls
 *.xlsx
+*.pdf
 *.mp4
 *.mov
+!public/clips/**/*.mp4
 
 # Local notes and test tools, never published
 handoff.md

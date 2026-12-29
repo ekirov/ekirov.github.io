@@ -21,11 +21,11 @@ const image = new URL(social.src, Astro.site);
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#0b0b0b" />
+    <meta name="theme-color" content="#ffffff" />
     <script is:inline>
-      // Apply a saved light theme before anything is drawn, so the page doesn't flash.
+      // Apply a saved dark theme before anything is drawn, so the page doesn't flash.
       try {
-        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+        if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
       } catch {}
     </script>
     <meta property="og:site_name" content={SITE_NAME} />

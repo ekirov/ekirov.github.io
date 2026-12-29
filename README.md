@@ -13,9 +13,58 @@ npm run dev      # local site
 npm test         # type-check, build and check links
 ```
 
+Every push to `main` is checked and then deployed by GitHub Actions.
+
 ## Add to it
 
-Add one Markdown file to `src/content/reports`, `projects` or `posts`. Its tile
-and page are created automatically. The fields are defined in `src/content.config.ts`.
+Each page is one Markdown file, and its file name is the URL. The site creates the
+page and its tile. Fields are defined in `src/content.config.ts`, and a wrong field
+fails the build.
 
-Every push to `main` is checked and then deployed by GitHub Actions.
+### Report
+
+`src/content/reports/<name>.md` becomes `/soccer/<name>/`.
+
+```md
+---
+title: "Tile and Page Title"
+kind: "Opponent Analysis"
+summary: "One line for the tile."
+lead: "The main conclusion, shown large at the top."
+order: 5
+uploaded: 2026-12-28
+season: "2024/25"       # optional
+note: "Editor's note."  # optional
+video: "https://www.youtube.com/watch?v=..."  # optional
+---
+
+## Each Heading Starts a Section
+
+*Optional small label*
+
+The text.
+
+> ![What the chart shows](../../assets/reports/<name>/chart.png)
+```
+
+- A `>` block is a visual. After the text it sits beside it. Straight after the
+  heading it goes on top at full width.
+- `###` subheadings become columns.
+- An image named `-dark` or `-light` shows only in that theme. `-wide` shows on
+  desktop and `-narrow` on smaller screens.
+
+### Project
+
+`src/content/projects/<name>.md` with `title`, `label`, `summary` and `order`. Add
+`link` to send the tile to another site, or `inProgress: true` for a tile without a
+link. With neither, the text becomes `/coding/<name>/`.
+
+### Blog post
+
+`src/content/posts/<name>.md` with `title`, `date` and `summary` becomes
+`/blog/<name>/`.
+
+### Tile picture
+
+`src/assets/tiles/<name>.png` (672×336, transparent) or a drawing in
+`src/art/<name>.svg` (480×180). Without either, the tile shows a plain pitch.

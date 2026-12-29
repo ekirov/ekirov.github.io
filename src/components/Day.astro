@@ -1,0 +1,6 @@
+---
+import { longDate } from '../dates';
+interface Props { date: Date; class?: string }
+const { date, class: className } = Astro.props;
+---
+<time class={className} datetime={date.toISOString().slice(0, 10)}>{longDate(date)}</time>

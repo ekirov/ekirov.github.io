@@ -7,17 +7,30 @@ export async function getStaticPaths() {
   return (await getCollection('reports')).map((report) => ({ params: { id: report.id }, props: { report } }));
 }
 const { report } = Astro.props;
-const { title, kind, lead, summary } = report.data;
+const { title, kind, lead, note, season, summary, video } = report.data;
+const videoId = video?.split('v=')[1];
 const { Content } = await render(report);
 ---
-<Inner title={`${title}: ${kind}`} description={summary} type="article">
+<Inner title={`${title}${season ? ` ${season}` : ''}: ${kind}`} description={summary} type="article">
   <article class="report">
     <a class="back" href="/soccer/">&larr; All soccer analysis</a>
     <header>
       <span class="tag">{kind}</span>
-      <h1>{title}</h1>
+      <h1>{title}{season && <span class="season"> {season}</span>}</h1>
       <p class="lead">{lead}</p>
+      {video && (
+        <div class="watch">
+          <iframe src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`Presentation: ${title}`} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
+          <p>Full presentation. <a href={video}>Watch on YouTube</a></p>
+        </div>
+      )}
     </header>
+    {note && (
+      <aside class="note" aria-labelledby="note">
+        <h2 class="tag" id="note">Editor’s Note</h2>
+        {note.trim().split(/\n\s*\n/).map((paragraph) => <p>{paragraph}</p>)}
+      </aside>
+    )}
     <ReportCards><Content /></ReportCards>
   </article>
 </Inner>

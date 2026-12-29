@@ -4,11 +4,11 @@ import Tile from '../../components/Tile.astro';
 import Inner from '../../layouts/Inner.astro';
 const reports = (await getCollection('reports')).sort((a, b) => a.data.order - b.data.order);
 ---
-<Inner title="Soccer analysis" description="Soccer analysis by Emil Kirov: opponent analysis, recruitment, development plans and scouting reports.">
-  <h1>Soccer analysis</h1>
+<Inner title="Soccer Analysis" description="Soccer analysis by Emil Kirov: opponent analysis, recruitment, development plans and scouting reports.">
+  <h1>Soccer Analysis</h1>
   <ul class="tiles" role="list">
     {reports.map(({ id, data }) => (
-      <Tile id={id} href={`/soccer/${id}/`} label={data.tileKind ?? data.kind} title={data.title} summary={data.summary} art={data.art} />
+      <Tile id={id} href={`/soccer/${id}/`} label={data.tileKind ?? data.kind} title={data.title} summary={data.summary} art={data.art} season={data.season} uploaded={data.uploaded} />
     ))}
   </ul>
 </Inner>

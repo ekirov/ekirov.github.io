@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { longDate } from '../../dates';
+import Day from '../../components/Day.astro';
 import Inner from '../../layouts/Inner.astro';
 const posts = (await getCollection('posts')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
@@ -14,7 +14,7 @@ const posts = (await getCollection('posts')).sort((a, b) => b.data.date.valueOf(
         <li>
           <a class="tile" href={`/blog/${id}/`}>
             <div class="tile-text">
-              <time class="tag" datetime={data.date.toISOString().slice(0, 10)}>{longDate(data.date)}</time>
+              <Day class="tag" date={data.date} />
               <h2>{data.title}</h2>
               <p>{data.summary}</p>
             </div>
