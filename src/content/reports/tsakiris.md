@@ -19,8 +19,8 @@ uploaded: 2026-12-28
 
 > ![Niko Tsakiris, San Jose Earthquakes: age 21 (DOB 19 Jun 2005), height 5'10", weight 154 lbs, position Attacking Midfielder.](../../assets/reports/tsakiris/profile-dark.png)
 > ![Niko Tsakiris, San Jose Earthquakes: age 21 (DOB 19 Jun 2005), height 5'10", weight 154 lbs, position Attacking Midfielder.](../../assets/reports/tsakiris/profile-light.png)
->
-> Sources: FotMob, MLS, Transfermarkt.
+
+> <small class="below">Sources: FotMob, MLS, Transfermarkt.</small>
 
 ## Performance Areas
 
@@ -107,8 +107,8 @@ Games missed with groin and adductor injuries are a weakness that should continu
 
 > ![Injuries, newest first. Groin surgery, May 12, 2026 to Aug 14, 2026, 95 days, 9 games missed; Groin injury, May 3, 2026 to May 11, 2026, 9 days, 1 game missed; Leg injury, May 13, 2025 to Jul 10, 2025, 59 days, 13 games missed; Leg injury, Mar 27, 2025 to Apr 3, 2025, 8 days, 1 game missed; Adductor injury, Feb 20, 2023 to May 4, 2023, 74 days, 14 games missed.](../../assets/reports/tsakiris/injuries-dark.png)
 > ![Injuries, newest first. Groin surgery, May 12, 2026 to Aug 14, 2026, 95 days, 9 games missed; Groin injury, May 3, 2026 to May 11, 2026, 9 days, 1 game missed; Leg injury, May 13, 2025 to Jul 10, 2025, 59 days, 13 games missed; Leg injury, Mar 27, 2025 to Apr 3, 2025, 8 days, 1 game missed; Adductor injury, Feb 20, 2023 to May 4, 2023, 74 days, 14 games missed.](../../assets/reports/tsakiris/injuries-light.png)
->
-> Source: Transfermarkt.
+
+> <small>Source: Transfermarkt.</small>
 
 ## Positioning Between the Lines
 

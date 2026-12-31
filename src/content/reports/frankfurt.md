@@ -21,7 +21,9 @@ uploaded: 2026-12-28
 > ![Bundesliga final table 2025/26: 6 Bayer Leverkusen, 68 goals for, 47 against, 59 points; 7 Freiburg, 51 goals for, 57 against, 47 points; 8 Eintracht Frankfurt, 61 goals for, 65 against, 44 points; 9 Augsburg, 45 goals for, 61 against, 43 points; 10 Mainz 05, 44 goals for, 53 against, 40 points.](../../assets/reports/frankfurt/league-2025-26-dark.png)
 > ![Bundesliga final table 2025/26: 6 Bayer Leverkusen, 68 goals for, 47 against, 59 points; 7 Freiburg, 51 goals for, 57 against, 47 points; 8 Eintracht Frankfurt, 61 goals for, 65 against, 44 points; 9 Augsburg, 45 goals for, 61 against, 43 points; 10 Mainz 05, 44 goals for, 53 against, 40 points.](../../assets/reports/frankfurt/league-2025-26-light.png)
 >
-> Bundesliga final tables. Source: FotMob, accessed 18 November 2026.
+> Bundesliga final tables.
+
+> <small class="below">Source: FotMob, accessed 18 November 2026.</small>
 
 Frankfurt declined in 2025/26 compared with 2024/25, falling from 3rd to 8th. The main difference was not in attack (68 goals for in 2024/25 vs 61 in 2025/26) but in defence (46 goals against vs 65). Despite the obvious need for reinforcements in the back line, this also points to a need for central-midfield additions: defensive support through recoveries, interceptions and pressing, and progressive passes to move the ball into the attacking half.
 
@@ -32,18 +34,22 @@ The last 6 matches of the season reflect spells during the season in which Frank
 > ![Last 6 Bundesliga results, oldest first. Won 2–1, Wolfsburg, away; Lost 1–3, RB Leipzig, home; Drew 1–1, Augsburg, away; Lost 1–2, Hamburger SV, home; Lost 2–3, Borussia Dortmund, away; Drew 2–2, Stuttgart, home.](../../assets/reports/frankfurt/last-6-results-dark.png)
 > ![Last 6 Bundesliga results, oldest first. Won 2–1, Wolfsburg, away; Lost 1–3, RB Leipzig, home; Drew 1–1, Augsburg, away; Lost 1–2, Hamburger SV, home; Lost 2–3, Borussia Dortmund, away; Drew 2–2, Stuttgart, home.](../../assets/reports/frankfurt/last-6-results-light.png)
 >
-> Frankfurt’s last 6 results, their score first. Source: Wyscout.
+> Frankfurt’s last 6 results, their score first.
+
+> <small>Source: Wyscout.</small>
 
 ## Team Trends
 
 > ![PPDA (lower = more intense pressing): Frankfurt 9.9, opponents 15.7. Match tempo (passes per minute of possession): Frankfurt 16.2, opponents 15.5.](../../assets/reports/frankfurt/pressing-tempo-dark.png)
 > ![PPDA (lower = more intense pressing): Frankfurt 9.9, opponents 15.7. Match tempo (passes per minute of possession): Frankfurt 16.2, opponents 15.5.](../../assets/reports/frankfurt/pressing-tempo-light.png)
 >
-> Pressing and tempo, Frankfurt vs opponents. Source: Wyscout.
+> Pressing and tempo, Frankfurt vs opponents.
 
 > ![Map of Frankfurt’s ball possession recoveries by pitch zone, colored by comparison with the league average. Attacking third: 12.1% of recoveries.](../../assets/reports/frankfurt/recoveries-map.png)
 >
-> Ball possession recoveries by zone. Source: Wyscout.
+> Ball possession recoveries by zone.
+
+> <small>Source: Wyscout.</small>
 
 Frankfurt press more intensely than their opponents and pass at a slightly higher tempo. However, despite this pressing, Frankfurt's ball recoveries in the attacking third are below the league average. One possible reading is that opponents are able to play through the press. The current central midfielders also show low values in loose-ball duel success (Larsson 20%, 1 of 5; Højlund 22%, 2 of 9) and progressive-pass accuracy (Højlund 58%, 7 of 12).
 
@@ -54,7 +60,9 @@ Frankfurt press more intensely than their opponents and pass at a slightly highe
 > ![Frankfurt central midfielders. E. Skhiri: age 31, height, cm 185, role 6, minutes 397, defensive duels 5.89 at 58%, loose-ball duels 3.17 at 57%, interceptions 4.08, own-half losses 2.95, recoveries 10.65, in own half 7.48, in opp. half 3.17, progressive passes 7.03 at 74%. H. Larsson: age 21, height, cm 187, role 6, minutes 352, defensive duels 3.32 at 69%, loose-ball duels 1.28 at 20%, interceptions 6.14, own-half losses 3.32, recoveries 5.37, in own half 4.60, in opp. half 0.77, progressive passes 5.88 at 70%. F. Chaïbi: age 23, height, cm 183, role 8, minutes 344, defensive duels 4.19 at 75%, loose-ball duels 1.57 at 50%, interceptions 2.88, own-half losses 3.40, recoveries 7.06, in own half 2.88, in opp. half 4.19, progressive passes 8.11 at 68%. O. Højlund: age 21, height, cm 184, role 8, minutes 303, defensive duels 8.32 at 50%, loose-ball duels 2.67 at 22%, interceptions 3.27, own-half losses 2.67, recoveries 5.05, in own half 3.27, in opp. half 1.78, progressive passes 3.56 at 58%. M. Dahoud: age 30, height, cm 178, role 8, minutes 96, defensive duels 7.50 at 75%, loose-ball duels 0.94 at 100%, interceptions 1.88, own-half losses 2.81, recoveries 7.50, in own half 3.75, in opp. half 3.75, progressive passes 1.88 at 100%.](../../assets/reports/frankfurt/midfielders-narrow-dark.png)
 > ![Frankfurt central midfielders. E. Skhiri: age 31, height, cm 185, role 6, minutes 397, defensive duels 5.89 at 58%, loose-ball duels 3.17 at 57%, interceptions 4.08, own-half losses 2.95, recoveries 10.65, in own half 7.48, in opp. half 3.17, progressive passes 7.03 at 74%. H. Larsson: age 21, height, cm 187, role 6, minutes 352, defensive duels 3.32 at 69%, loose-ball duels 1.28 at 20%, interceptions 6.14, own-half losses 3.32, recoveries 5.37, in own half 4.60, in opp. half 0.77, progressive passes 5.88 at 70%. F. Chaïbi: age 23, height, cm 183, role 8, minutes 344, defensive duels 4.19 at 75%, loose-ball duels 1.57 at 50%, interceptions 2.88, own-half losses 3.40, recoveries 7.06, in own half 2.88, in opp. half 4.19, progressive passes 8.11 at 68%. O. Højlund: age 21, height, cm 184, role 8, minutes 303, defensive duels 8.32 at 50%, loose-ball duels 2.67 at 22%, interceptions 3.27, own-half losses 2.67, recoveries 5.05, in own half 3.27, in opp. half 1.78, progressive passes 3.56 at 58%. M. Dahoud: age 30, height, cm 178, role 8, minutes 96, defensive duels 7.50 at 75%, loose-ball duels 0.94 at 100%, interceptions 1.88, own-half losses 2.81, recoveries 7.50, in own half 3.75, in opp. half 3.75, progressive passes 1.88 at 100%.](../../assets/reports/frankfurt/midfielders-narrow-light.png)
 >
-> Most minutes first. Duels, interceptions, losses, recoveries and passes are per 90, with success %. Source: Wyscout, 6 matches.
+> Most minutes first. Duels, interceptions, losses, recoveries and passes are per 90, with success %.
+
+> <small>Source: Wyscout, 6 matches.</small>
 
 ## Target Profiles
 
@@ -65,7 +73,9 @@ Frankfurt press more intensely than their opponents and pass at a slightly highe
 > ![Obinna Nwobodo: club FC Cincinnati, age 29, height 178 cm, position CDM, CM, RM, caps 4 (Nigeria U20), market value €2.50m, contract ends Dec 2027, injuries 8 since 2020.](../../assets/reports/frankfurt/profile-nwobodo-dark.png)
 > ![Obinna Nwobodo: club FC Cincinnati, age 29, height 178 cm, position CDM, CM, RM, caps 4 (Nigeria U20), market value €2.50m, contract ends Dec 2027, injuries 8 since 2020.](../../assets/reports/frankfurt/profile-nwobodo-light.png)
 >
-> As of November 2026. Source: Transfermarkt.
+> As of November 2026.
+
+> <small>Source: Transfermarkt.</small>
 
 The three targets differ most in age (17 to 29), height (173 to 183 cm), market value (€2.50m to €14.00m) and injury history, from none recorded for Lira to eight injuries for Nwobodo since 2020. What these differences mean for each transfer is set out under Transfer Considerations.
 
@@ -76,7 +86,9 @@ The three targets differ most in age (17 to 29), height (173 to 183 cm), market 
 > ![Per 90 for each target. Adri Mehmeti, midfield: passes 54.06 at 86.1%, expected pass completion 84.5% at +1.6 pp, tackles 3.99 at 71.8%, interceptions 1.51, fouls committed 1.20, recoveries 3.18, recoveries in opp. half 1.16, ball losses 0.23, fouls won 0.81, aerial duels 2.52 at 56.9%, dribbles 0.58 at 53.3%. Erik Lira, midfield: passes 52.49 at 90.0%, expected pass completion 84.8% at +5.2 pp, tackles 3.58 at 75.6%, interceptions 0.40, fouls committed 0.64, recoveries 2.55, recoveries in opp. half 1.19, ball losses 0.16, fouls won 0.80, aerial duels 1.04 at 38.5%, dribbles 0.40 at 100.0%. Obinna Nwobodo, midfield: passes 39.53 at 84.2%, expected pass completion 84.8% at −0.5 pp, tackles 3.77 at 84.1%, interceptions 0.71, fouls committed 2.08, recoveries 2.57, recoveries in opp. half 0.71, ball losses 0.05, fouls won 0.55, aerial duels 1.20 at 54.5%, dribbles 0.60 at 63.6%. Erik Lira, centre-back: passes 38.97 at 88.5%, expected pass completion 85.9% at +2.6 pp, tackles 4.90 at 80.0%, interceptions 0.82, fouls committed 0.77, recoveries 3.30, recoveries in opp. half 0.82, ball losses 0.36, fouls won 1.19, aerial duels 1.55 at 46.7%, dribbles 0.52 at 60.0%.](../../assets/reports/frankfurt/metrics-narrow-dark.png)
 > ![Per 90 for each target. Adri Mehmeti, midfield: passes 54.06 at 86.1%, expected pass completion 84.5% at +1.6 pp, tackles 3.99 at 71.8%, interceptions 1.51, fouls committed 1.20, recoveries 3.18, recoveries in opp. half 1.16, ball losses 0.23, fouls won 0.81, aerial duels 2.52 at 56.9%, dribbles 0.58 at 53.3%. Erik Lira, midfield: passes 52.49 at 90.0%, expected pass completion 84.8% at +5.2 pp, tackles 3.58 at 75.6%, interceptions 0.40, fouls committed 0.64, recoveries 2.55, recoveries in opp. half 1.19, ball losses 0.16, fouls won 0.80, aerial duels 1.04 at 38.5%, dribbles 0.40 at 100.0%. Obinna Nwobodo, midfield: passes 39.53 at 84.2%, expected pass completion 84.8% at −0.5 pp, tackles 3.77 at 84.1%, interceptions 0.71, fouls committed 2.08, recoveries 2.57, recoveries in opp. half 0.71, ball losses 0.05, fouls won 0.55, aerial duels 1.20 at 54.5%, dribbles 0.60 at 63.6%. Erik Lira, centre-back: passes 38.97 at 88.5%, expected pass completion 85.9% at +2.6 pp, tackles 4.90 at 80.0%, interceptions 0.82, fouls committed 0.77, recoveries 3.30, recoveries in opp. half 0.82, ball losses 0.36, fouls won 1.19, aerial duels 1.55 at 46.7%, dribbles 0.52 at 60.0%.](../../assets/reports/frankfurt/metrics-narrow-light.png)
 >
-> Per 90, with success %. Red = best of the three midfield columns. Source: Driblab.
+> Per 90, with success %. Red = best of the three midfield columns.
+
+> <small>Source: Driblab.</small>
 
 As midfielders, Mehmeti (2,324 min) and Lira (1,130 min) are ahead of Nwobodo (1,646 min) in passing volume and accuracy and in recoveries in the opponent half. Nwobodo's aggression and physicality show in the highest tackle success (84.1%) and the most fouls committed (2.08 per 90). Mehmeti and Lira are close in most other metrics; Lira is the more accurate passer (90.0% vs 86.1%), while Mehmeti makes more interceptions (1.51 vs 0.40 per 90) and aerial duels (2.52 vs 1.04). The per-90 values are not adjusted for league strength (MLS vs Liga MX). The video shows differences the numbers do not.
 

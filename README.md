@@ -49,6 +49,9 @@ The text.
 
 - A `>` block is a visual. After the text it sits beside it. Straight after the
   heading it goes on top at full width.
+- A `>` block with only `<small>Source: ...</small>` after the visuals is the source
+  note: small print, in the right margin on wide screens. `<small class="below">`
+  keeps it under the visuals.
 - `###` subheadings become columns.
 - An image named `-dark` or `-light` shows only in that theme. `-wide` shows on
   desktop and `-narrow` on smaller screens.

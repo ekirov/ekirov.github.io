@@ -5,6 +5,8 @@
 // Placed before the text, visuals go on top at full width, with the text under them.
 // "### Subheadings" become columns.
 // The report's own words get a light shade; tables, images and captions don't.
+// A ">" block that is only <small> text is the source note: small print under the visuals, or in the right margin on wide screens.
+// <small class="below"> keeps it under the visuals, for a section next to a long editor's note.
 // Images named *-dark and *-light show only in that theme; *-wide-* only on desktop, *-narrow-* only below that.
 const html = await Astro.slots.render('default');
 const blocks = html.trim().split(/(?=<h2[\s>])/);
@@ -26,6 +28,7 @@ const cards = blocks.map((part) => {
 });
 // Several images in one block (not counting the light copies) take the whole row.
 const isGroup = (visual: string) => (visual.match(/<img[^>]*>/g) ?? []).filter((img) => !img.includes('-light.')).length > 1;
+const isSources = (visual: string) => /^\s*<p><small[ >]/.test(visual);
 ---
 {intro && <div class="prose" set:html={intro} />}
 {cards.map((card) => {
@@ -51,7 +54,7 @@ const isGroup = (visual: string) => (visual.match(/<img[^>]*>/g) ?? []).filter((
       {card.visuals.length > 0 && (
         <div class="visuals">
           {card.visuals.map((visual) => (
-            <div class:list={['visual', { filled: /<(img|video)/.test(visual), group: isGroup(visual) }]} set:html={visual} />
+            <div class:list={[isSources(visual) ? 'sources' : 'visual', { filled: /<(img|video)/.test(visual), group: isGroup(visual) }]} set:html={visual} />
           ))}
         </div>
       )}

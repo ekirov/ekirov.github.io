@@ -227,6 +227,15 @@ ul.certificates { display: flex; gap: 24px; margin-top: 20px; }
   .report:has(> .note) { position: relative; }
   .note { position: absolute; top: 52px; left: calc(100% + 32px); width: 194px; padding: 0 0 0 16px; border-left: 1px solid var(--line); }
 }
+/* Source notes: small print under the visuals, or in the right margin next to them */
+.sources { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; color: var(--muted); font-size: 11px; line-height: 1.45; }
+.sources small { font-size: inherit; }
+.report-card:not(.wide) > .visuals:has(> .sources) { display: grid; align-content: start; }
+@media (max-width: 1349px) { .sources { margin-top: -16px; } }
+.sources:has(.below) { margin-top: -16px; }
+@media (min-width: 1350px) {
+  .report:has(> .note) .sources:not(:has(.below)) { position: absolute; left: calc(100% + 32px); align-self: end; width: 194px; padding-left: 16px; border-left: 1px solid var(--line); }
+}
 .prose { padding-top: 28px; border-top: 1px solid var(--line); color: var(--body); }
 .prose:has(+ .report-card) { padding-bottom: 28px; }
 .prose > * { max-width: 65ch; }

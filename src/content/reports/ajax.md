@@ -20,19 +20,23 @@ uploaded: 2026-12-28
 > ![Ajax’s last five matches, oldest first. Won 1–0, Almere City, away, 2 Mar 2025, Eredivisie, 1st · +8 on PSV; Won 1–0, PEC Zwolle, away, 9 Mar 2025, Eredivisie, 1st · +8 on PSV; Lost 1–4, Eintracht Frankfurt, away, 13 Mar 2025, UEFA Europa League, Round of 16 · 2nd leg, 1st leg: L 1–2, League position: no change; Drew 2–2, AZ, home, 16 Mar 2025, Eredivisie, 1st · +6 on PSV; Won 2–0, PSV, away, 30 Mar 2025, Eredivisie, 1st · +9 on PSV.](../../assets/reports/ajax/last-five-narrow-dark.png)
 > ![Ajax’s last five matches, oldest first. Won 1–0, Almere City, away, 2 Mar 2025, Eredivisie, 1st · +8 on PSV; Won 1–0, PEC Zwolle, away, 9 Mar 2025, Eredivisie, 1st · +8 on PSV; Lost 1–4, Eintracht Frankfurt, away, 13 Mar 2025, UEFA Europa League, Round of 16 · 2nd leg, 1st leg: L 1–2, League position: no change; Drew 2–2, AZ, home, 16 Mar 2025, Eredivisie, 1st · +6 on PSV; Won 2–0, PSV, away, 30 Mar 2025, Eredivisie, 1st · +9 on PSV.](../../assets/reports/ajax/last-five-narrow-light.png)
 >
-> Ajax’s score first. League positions are after each match. Source: Wyscout; league positions and first-leg score added by Emil Kirov.
+> Ajax’s score first. League positions are after each match.
+
+> <small>Source: Wyscout; league positions and first-leg score added by Emil Kirov.</small>
 
 ## Formations
 
 > ![Ajax 4-3-3 against AZ, home, 2–2. GK Matheus (16), RB Gaaei (3), RCB Šutalo (37), LCB Baas (15), LB Hato (4), RCMF Fitz-Jim (28), DMF Henderson (6), LCMF Taylor (8), RWF Traoré (20), CF Brobbey (9), LWF Godts (11).](../../assets/reports/ajax/lineup-az-dark.png)
 > ![Ajax 4-3-3 against AZ, home, 2–2. GK Matheus (16), RB Gaaei (3), RCB Šutalo (37), LCB Baas (15), LB Hato (4), RCMF Fitz-Jim (28), DMF Henderson (6), LCMF Taylor (8), RWF Traoré (20), CF Brobbey (9), LWF Godts (11).](../../assets/reports/ajax/lineup-az-light.png)
 >
-> Starting XI against AZ. Positions are schematic. Source: Wyscout.
+> Starting XI against AZ. Positions are schematic.
 
 > ![Ajax 4-3-3 against PSV, away, 2–0. GK Matheus (16), RB Lucas Rosa (2), RCB Šutalo (37), LCB Baas (15), LB Hato (4), RCMF Klaassen (18), DMF Henderson (6), LCMF Taylor (8), RWF Berghuis (23), CF Brobbey (9), LWF Godts (11).](../../assets/reports/ajax/lineup-psv-dark.png)
 > ![Ajax 4-3-3 against PSV, away, 2–0. GK Matheus (16), RB Lucas Rosa (2), RCB Šutalo (37), LCB Baas (15), LB Hato (4), RCMF Klaassen (18), DMF Henderson (6), LCMF Taylor (8), RWF Berghuis (23), CF Brobbey (9), LWF Godts (11).](../../assets/reports/ajax/lineup-psv-light.png)
 >
-> Starting XI against PSV. Positions are schematic. Source: Wyscout.
+> Starting XI against PSV. Positions are schematic.
+
+> <small>Source: Wyscout.</small>
 
 **Wingers** are inverted, quick, and technical.
 
@@ -53,12 +57,14 @@ uploaded: 2026-12-28
 > ![Ajax losses by third: own third 42.3%, middle third 37.8%, opponent third 19.8%.](../../assets/reports/ajax/losses-thirds-dark.png)
 > ![Ajax losses by third: own third 42.3%, middle third 37.8%, opponent third 19.8%.](../../assets/reports/ajax/losses-thirds-light.png)
 >
-> Share of Ajax’s losses, all five matches. Source: Wyscout.
+> Share of Ajax’s losses, all five matches.
 
 > ![Accurate build-up passes received: B. Brobbey 23 in 300 min, J. Hato 14 in 402 min, M. Godts 12 in 318 min, A. Gaaei 10 in 293 min, S. Berghuis 9 in 301 min.](../../assets/reports/ajax/receivers-dark.png)
 > ![Accurate build-up passes received: B. Brobbey 23 in 300 min, J. Hato 14 in 402 min, M. Godts 12 in 318 min, A. Gaaei 10 in 293 min, S. Berghuis 9 in 301 min.](../../assets/reports/ajax/receivers-light.png)
 >
 > Accurate build-up passes received, all five matches. Totals are minimums: Wyscout lists only each passer’s top receivers.
+
+> <small>Source: Wyscout.</small>
 
 There are three trends I want to look at. The first being how Ajax builds up. They are primarily a countering/transitioning team, so in the build-out they are content relying on their individual player traits, in particular Brobbey with his hold-up play, which shows in the chart.
 
@@ -85,12 +91,14 @@ So it's important to press together as a team but not press too hard, while also
 > ![PPDA, lower means more pressing: Ajax 16.76, Opponents 10.19.](../../assets/reports/ajax/ppda-dark.png)
 > ![PPDA, lower means more pressing: Ajax 16.76, Opponents 10.19.](../../assets/reports/ajax/ppda-light.png)
 >
-> Passes allowed per defensive action: lower = more pressing. Covers 328 minutes in a 4-3-3, none of them against Frankfurt. Source: Wyscout.
+> Passes allowed per defensive action: lower = more pressing. Covers 328 minutes in a 4-3-3, none of them against Frankfurt.
 
 > ![Ajax recoveries by third: own third 51.7%, middle third 37.0%, opponent third 11.4%.](../../assets/reports/ajax/recoveries-thirds-dark.png)
 > ![Ajax recoveries by third: own third 51.7%, middle third 37.0%, opponent third 11.4%.](../../assets/reports/ajax/recoveries-thirds-light.png)
 >
-> Share of Ajax’s recoveries, all five matches. Source: Wyscout.
+> Share of Ajax’s recoveries, all five matches.
+
+> <small>Source: Wyscout.</small>
 
 The next trend is how Ajax defends. They are not a pressing team, especially compared to how other teams have learned to press them. They are content in a low block, sitting deep, looking to transition. We can see this in their PPDA numbers and where they recover the ball on the pitch.
 
@@ -125,7 +133,9 @@ In a high block they leave gaps between the midfield and defensive lines because
 > ![Ajax players per 90. J. Hato, LB, 402 minutes: Goals 0.00, xG 0.00, xA 0.03, Shot assists 0.22, Touches in box 2.01, Dribbles 0.22, Offensive duels 4.03, Deep completions 0.22, Crosses 1.57, Progressive passes 5.82. K. Taylor, LCMF, 396 minutes: Goals 0.68, xG 0.30, xA 0.24, Shot assists 0.68, Touches in box 2.50, Dribbles 0.91, Offensive duels 4.77, Deep completions 0.45, Crosses 0.91, Progressive passes 4.55. Y. Baas, LCB, 353 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.25, Offensive duels 2.04, Deep completions 0.25, Crosses 0.00, Progressive passes 11.98. M. Godts, LWF, 318 minutes: Goals 0.00, xG 0.19, xA 0.08, Shot assists 0.85, Touches in box 3.68, Dribbles 5.09, Offensive duels 14.43, Deep completions 2.83, Crosses 1.42, Progressive passes 4.25. S. Berghuis, RWF, 301 minutes: Goals 0.00, xG 0.08, xA 0.07, Shot assists 0.90, Touches in box 1.50, Dribbles 2.69, Offensive duels 6.88, Deep completions 0.90, Crosses 2.99, Progressive passes 6.88. B. Brobbey, CF, 300 minutes: Goals 0.00, xG 0.41, xA 0.00, Shot assists 0.30, Touches in box 3.90, Dribbles 1.50, Offensive duels 12.00, Deep completions 0.90, Crosses 0.00, Progressive passes 0.90. A. Gaaei, RB, 293 minutes: Goals 0.31, xG 0.06, xA 0.19, Shot assists 0.31, Touches in box 1.54, Dribbles 0.31, Offensive duels 2.15, Deep completions 0.31, Crosses 3.38, Progressive passes 5.22. J. Šutalo, RCB, 291 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.62, Offensive duels 2.16, Deep completions 0.31, Crosses 0.00, Progressive passes 5.26. J. Henderson, DMF, 242 minutes: Goals 0.00, xG 0.04, xA 0.06, Shot assists 0.74, Touches in box 0.00, Dribbles 0.37, Offensive duels 1.49, Deep completions 1.12, Crosses 1.12, Progressive passes 12.64. B. Traoré, RWF, 230 minutes: Goals 0.39, xG 0.26, xA 0.25, Shot assists 1.17, Touches in box 3.13, Dribbles 1.96, Offensive duels 11.35, Deep completions 2.35, Crosses 0.39, Progressive passes 3.52. D. Rugani, RCB, 225 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.00, Offensive duels 0.80, Deep completions 0.00, Crosses 0.40, Progressive passes 8.40. Lucas Rosa, LB, 185 minutes: Goals 0.00, xG 0.01, xA 0.16, Shot assists 0.49, Touches in box 0.49, Dribbles 0.97, Offensive duels 7.78, Deep completions 0.49, Crosses 1.46, Progressive passes 9.73.](../../assets/reports/ajax/danger-narrow-dark.png)
 > ![Ajax players per 90. J. Hato, LB, 402 minutes: Goals 0.00, xG 0.00, xA 0.03, Shot assists 0.22, Touches in box 2.01, Dribbles 0.22, Offensive duels 4.03, Deep completions 0.22, Crosses 1.57, Progressive passes 5.82. K. Taylor, LCMF, 396 minutes: Goals 0.68, xG 0.30, xA 0.24, Shot assists 0.68, Touches in box 2.50, Dribbles 0.91, Offensive duels 4.77, Deep completions 0.45, Crosses 0.91, Progressive passes 4.55. Y. Baas, LCB, 353 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.25, Offensive duels 2.04, Deep completions 0.25, Crosses 0.00, Progressive passes 11.98. M. Godts, LWF, 318 minutes: Goals 0.00, xG 0.19, xA 0.08, Shot assists 0.85, Touches in box 3.68, Dribbles 5.09, Offensive duels 14.43, Deep completions 2.83, Crosses 1.42, Progressive passes 4.25. S. Berghuis, RWF, 301 minutes: Goals 0.00, xG 0.08, xA 0.07, Shot assists 0.90, Touches in box 1.50, Dribbles 2.69, Offensive duels 6.88, Deep completions 0.90, Crosses 2.99, Progressive passes 6.88. B. Brobbey, CF, 300 minutes: Goals 0.00, xG 0.41, xA 0.00, Shot assists 0.30, Touches in box 3.90, Dribbles 1.50, Offensive duels 12.00, Deep completions 0.90, Crosses 0.00, Progressive passes 0.90. A. Gaaei, RB, 293 minutes: Goals 0.31, xG 0.06, xA 0.19, Shot assists 0.31, Touches in box 1.54, Dribbles 0.31, Offensive duels 2.15, Deep completions 0.31, Crosses 3.38, Progressive passes 5.22. J. Šutalo, RCB, 291 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.62, Offensive duels 2.16, Deep completions 0.31, Crosses 0.00, Progressive passes 5.26. J. Henderson, DMF, 242 minutes: Goals 0.00, xG 0.04, xA 0.06, Shot assists 0.74, Touches in box 0.00, Dribbles 0.37, Offensive duels 1.49, Deep completions 1.12, Crosses 1.12, Progressive passes 12.64. B. Traoré, RWF, 230 minutes: Goals 0.39, xG 0.26, xA 0.25, Shot assists 1.17, Touches in box 3.13, Dribbles 1.96, Offensive duels 11.35, Deep completions 2.35, Crosses 0.39, Progressive passes 3.52. D. Rugani, RCB, 225 minutes: Goals 0.00, xG 0.00, xA 0.00, Shot assists not listed, Touches in box 0.00, Dribbles 0.00, Offensive duels 0.80, Deep completions 0.00, Crosses 0.40, Progressive passes 8.40. Lucas Rosa, LB, 185 minutes: Goals 0.00, xG 0.01, xA 0.16, Shot assists 0.49, Touches in box 0.49, Dribbles 0.97, Offensive duels 7.78, Deep completions 0.49, Crosses 1.46, Progressive passes 9.73.](../../assets/reports/ajax/danger-narrow-light.png)
 >
-> Per 90, all five matches. Highlighted = top three of these 12 players. – = not listed for shot assists. Source: Wyscout.
+> Per 90, all five matches. Highlighted = top three of these 12 players. – = not listed for shot assists.
+
+> <small>Source: Wyscout.</small>
 
 As mentioned, Ajax does rely on individual player skills. Looking at their stats, Brobbey, Hato, Godts, Traoré and Berghuis are the players to always keep an eye on.
 

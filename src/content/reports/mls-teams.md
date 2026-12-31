@@ -19,7 +19,9 @@ uploaded: 2026-12-28
 > ![Last six results, oldest first. NYCFC: D 1–1 Toronto away, D 0–0 Nashville SC home, L 1–2 New England home, W 2–0 Real Salt Lake away, L 0–1 New York RB home, D 2–2 Atlanta United away; main formation 4-2-3-1, 58% of match time. New England: W 3–1 Columbus Crew away, L 1–2 LA Galaxy away, W 2–1 New York City away, W 2–1 Chicago Fire away, W 4–2 Orlando City home, L 0–3 Real Salt Lake away; main formation 4-3-3, 55% of match time. Red Bulls: L 1–3 Philadelphia Union home, D 0–0 Seattle Sounders away, L 0–2 Los Angeles FC away, W 1–0 Columbus Crew away, W 1–0 New York City away, L 0–3 St. Louis City home; main formation 4-3-3, 96% of match time.](../../assets/reports/mls-teams/results-narrow-dark.png)
 > ![Last six results, oldest first. NYCFC: D 1–1 Toronto away, D 0–0 Nashville SC home, L 1–2 New England home, W 2–0 Real Salt Lake away, L 0–1 New York RB home, D 2–2 Atlanta United away; main formation 4-2-3-1, 58% of match time. New England: W 3–1 Columbus Crew away, L 1–2 LA Galaxy away, W 2–1 New York City away, W 2–1 Chicago Fire away, W 4–2 Orlando City home, L 0–3 Real Salt Lake away; main formation 4-3-3, 55% of match time. Red Bulls: L 1–3 Philadelphia Union home, D 0–0 Seattle Sounders away, L 0–2 Los Angeles FC away, W 1–0 Columbus Crew away, W 1–0 New York City away, L 0–3 St. Louis City home; main formation 4-3-3, 96% of match time.](../../assets/reports/mls-teams/results-narrow-light.png)
 >
-> Oldest to newest, team’s goals first. Source for all charts: Hudl Wyscout team reports, 6 MLS matches per team (30 Aug – 1 Oct 2026). See note 1.
+> Oldest to newest, team’s goals first. See note 1.
+
+> <small>Source for all charts: Hudl Wyscout team reports, 6 MLS matches per team (30 Aug – 1 Oct 2026).</small>
 
 ## Build-Up: Key Players
 

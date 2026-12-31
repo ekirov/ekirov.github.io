@@ -22,8 +22,8 @@ Timo is 30 years old, primarily plays on the left wing, but can play up top as w
 
 > ![Timo Werner, San Jose Earthquakes: age 30 (DOB 6 Mar 1996), height 5'11", weight 165 lbs, position Left Winger, preferred foot Right, country Germany, place of birth Stuttgart, joined Jan 29, 2026, player category Designated Player, International.](../../assets/reports/werner/profile-dark.png)
 > ![Timo Werner, San Jose Earthquakes: age 30 (DOB 6 Mar 1996), height 5'11", weight 165 lbs, position Left Winger, preferred foot Right, country Germany, place of birth Stuttgart, joined Jan 29, 2026, player category Designated Player, International.](../../assets/reports/werner/profile-light.png)
->
-> Sources: FotMob, MLS, Transfermarkt, San Jose Earthquakes.
+
+> <small>Sources: FotMob, MLS, Transfermarkt, San Jose Earthquakes.</small>
 
 ## Performance Areas
 
@@ -118,7 +118,9 @@ Looking at his injury history this past season, we can see that he has missed 12
 > ![Injuries, newest first. Leg injury, Aug 24, 2026 to Sep 17, 2026, 25 days, 4 games missed; Muscle injury, Apr 27, 2026 to Jul 21, 2026, 86 days, 6 games missed; Leg injury, Mar 23, 2026 to Apr 14, 2026, 23 days, 2 games missed; Muscular problems, Dec 1, 2025 to Dec 8, 2025, 8 days, 2 games missed; Muscular problems, Oct 1, 2025 to Oct 6, 2025, 6 days, 1 games missed.](../../assets/reports/werner/injuries-dark.png)
 > ![Injuries, newest first. Leg injury, Aug 24, 2026 to Sep 17, 2026, 25 days, 4 games missed; Muscle injury, Apr 27, 2026 to Jul 21, 2026, 86 days, 6 games missed; Leg injury, Mar 23, 2026 to Apr 14, 2026, 23 days, 2 games missed; Muscular problems, Dec 1, 2025 to Dec 8, 2025, 8 days, 2 games missed; Muscular problems, Oct 1, 2025 to Oct 6, 2025, 6 days, 1 games missed.](../../assets/reports/werner/injuries-light.png)
 >
-> Seasons 25/26 and 26/27. Injuries after he joined San Jose are listed under the 2026 MLS season. Source: Transfermarkt.
+> Seasons 25/26 and 26/27. Injuries after he joined San Jose are listed under the 2026 MLS season.
+
+> <small>Source: Transfermarkt.</small>
 
 ## Goal Involvements
 
