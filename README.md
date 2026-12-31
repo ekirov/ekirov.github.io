@@ -55,6 +55,8 @@ The text.
 - `###` subheadings become columns.
 - An image named `-dark` or `-light` shows only in that theme. `-wide` shows on
   desktop and `-narrow` on smaller screens.
+- `src/assets/social/<name>.jpg` (1200x630) is the picture shown when the link is
+  shared. Without one, the main photo is used.
 
 ### Project
 
