@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import photo from '../assets/about.jpg';
+import kick from '../assets/about/kick.jpg';
 import college from '../assets/about/de-anza-college.png';
 import force from '../assets/about/de-anza-force.png';
 import elvtr from '../assets/about/elvtr-certificate.png';
@@ -15,8 +16,11 @@ const certificates = [
 <Inner title="About Me" description="I play the game, coach it and build tools to analyze it.">
   <h1>About Me</h1>
   <section class="about-intro">
-    <Image src={photo} alt="Emil Kirov smiling and holding a tall gold trophy" width={168} height={168} densities={[1, 2, 3]} loading="eager" />
-    <div>
+    <div class="photos">
+      <Image src={photo} alt="Emil Kirov smiling and holding a tall gold trophy" width={168} height={168} densities={[1, 2, 3]} loading="eager" />
+      <Image src={kick} alt="Emil Kirov playing soccer" width={168} height={168} densities={[1, 2, 3]} loading="eager" />
+    </div>
+    <div class="intro-text">
       <h2>Software Engineer, Soccer Player and Coach</h2>
       <p>I'm a software engineer by profession and a soccer player and coach outside of it. I do soccer analysis because I love the game, and what I learn goes into the soccer projects I build on the side.</p>
       <p>I'm always happy to talk about soccer, analysis or a project idea, so feel free to reach out.</p>

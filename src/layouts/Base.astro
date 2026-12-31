@@ -8,7 +8,7 @@ import social from '../assets/social.jpg';
 import { SITE_NAME } from '../nav';
 
 interface Props { title?: string; description: string; type?: 'website' | 'article'; noindex?: boolean; preview?: { image: ImageMetadata; alt: string } }
-const { title, description, type = 'website', noindex = false, preview = { image: social, alt: 'Emil Kirov playing soccer' } } = Astro.props;
+const { title, description, type = 'website', noindex = false, preview = { image: social, alt: 'Emil Kirov smiling in sunglasses at a soccer stadium' } } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
 const url = new URL(Astro.url.pathname, Astro.site);
 const image = new URL(preview.image.src, Astro.site);
