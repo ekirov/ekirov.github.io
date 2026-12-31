@@ -221,6 +221,27 @@ ul.certificates { display: flex; gap: 24px; margin-top: 20px; }
 [data-theme='dark'] .visual img[src*='-light.'], :root:not([data-theme='dark']) .visual img[src*='-dark.'] { display: none; }
 @media (min-width: 1024px) { .visual img[src*='-narrow-'] { display: none; } }
 @media (max-width: 1023px) { .visual img[src*='-wide-'] { display: none; } }
+/* Section links in the left margin: a list when there is room, short lines that open into the list otherwise. Not on phones and tablets. */
+.toc { display: none; position: fixed; z-index: 1; top: 50%; transform: translateY(-50%); max-height: calc(100vh - 32px); font-size: 13px; line-height: 1.35; }
+.toc ul { scroll-target-group: auto; } /* lets :target-current mark the section being read, in browsers that have it */
+.toc a { display: flex; align-items: center; color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.toc a:focus-visible { outline-offset: -2px; }
+.toc a:target-current { color: var(--text); font-weight: 600; }
+.report-card h2 { scroll-margin-top: 48px; }
+@media (min-width: 1024px) and (max-width: 1511px) and (hover: hover) {
+  .toc { display: block; left: 105px; width: 30px; padding: 8px 0; overflow: hidden; border: 1px solid transparent; border-left: 0; border-radius: 0 var(--radius) var(--radius) 0; white-space: nowrap; }
+  .toc a { min-height: 26px; padding: 0 18px 0 8px; gap: 14px; }
+  .toc a::before { content: ''; flex: none; width: 14px; height: 2px; background: var(--muted); opacity: .5; }
+  .toc a:is(:hover, :focus-visible)::before { background: var(--text); opacity: 1; }
+  .toc a:target-current::before { background: var(--text); opacity: 1; }
+  .toc:hover, .toc:has(:focus-visible) { width: max-content; overflow-y: auto; background: var(--page); border-color: var(--line); }
+}
+@media (min-width: 1512px) {
+  .toc { display: block; left: 124px; width: 150px; overflow-y: auto; border-left: 1px solid var(--line); }
+  .toc a { min-height: 26px; padding: 4px 0 4px 14px; }
+  .content:has(> .report > .toc) { margin-left: max(158px, (100% - 1186px) / 2); }
+}
 /* Editor's note: under the title, or in the right margin when there is room */
 .note { display: flex; flex-direction: column; gap: 8px; padding-bottom: 32px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 @media (min-width: 1350px) {

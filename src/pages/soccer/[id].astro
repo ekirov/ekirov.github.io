@@ -10,7 +10,8 @@ export async function getStaticPaths() {
 const { report } = Astro.props;
 const { title, kind, lead, note, season, summary, video } = report.data;
 const videoId = video?.split('v=')[1];
-const { Content } = await render(report);
+const { Content, headings } = await render(report);
+const sections = headings.filter(({ depth }) => depth === 2);
 // Link preview: src/assets/social/<id>.jpg (1200x630). Without one, the main photo is used.
 const pictures = import.meta.glob<ImageMetadata>('../../assets/social/*.jpg', { import: 'default', eager: true });
 const picture = pictures[`../../assets/social/${report.id}.jpg`];
@@ -18,6 +19,13 @@ const picture = pictures[`../../assets/social/${report.id}.jpg`];
 <Inner title={`${title}${season ? ` ${season}` : ''}: ${kind}`} description={summary} type="article" preview={picture && { image: picture, alt: title }}>
   <article class="report">
     <a class="back" href="/soccer/">&larr; All soccer analysis</a>
+    {sections.length > 1 && (
+      <nav class="toc" aria-label="Sections">
+        <ul role="list">
+          {sections.map(({ slug, text }) => <li><a href={`#${slug}`}>{text}</a></li>)}
+        </ul>
+      </nav>
+    )}
     <header>
       <span class="tag">{kind}</span>
       <h1>{title}{season && <span class="season"> {season}</span>}</h1>
